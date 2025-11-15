@@ -1,0 +1,27 @@
+ span {
+   
+    background-color: rgb(1, 1, 59);
+    display:block;
+    color:white;
+   padding-top:20px ;
+   padding-bottom:10px ;
+ }
+
+h2{background-color: blue;
+
+color: rgb(6, 8, 80);}
+
+#a{
+    color:blue;
+}
+
+#b{
+    color:red;
+}
+
+#c{
+    color:green;
+}
+.all{
+     text-align: center;
+}
